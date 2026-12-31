@@ -1,4 +1,6 @@
 {
+  "manifestVersion": 1,
+  "apiVersion": "v1",
   "name": "MultiLang Lyrics Repository",
   "description": "Lyrics fetcher and AI generator for English, Manipuri (Meiteilon), Hindi, and more.",
   "version": "1.0.0",
@@ -7,12 +9,17 @@
     {
       "id": "multilang-lyrics-en-mni-hi",
       "name": "MultiLang Lyrics (EN / MNI / HI)",
-      "description": "Fetches synced lyrics from LRCLIB and falls back to Gemini AI for regional languages like Manipuri.",
+      "description": "Fetches synced lyrics from LRCLIB and falls back to Gemini AI for regional languages.",
       "version": "1.0.0",
       "author": "Edison Chandam",
       "type": "lyrics",
-      "languages": ["en", "mni", "hi", "auto"],
-      "url": "https://raw.githubusercontent.com/edisonchandam/multilang-lyrics-plugin/main/plugins/multilang_lyrics.js"
+      "languages": [
+        "en",
+        "mni",
+        "hi",
+        "auto"
+      ],
+      "url": "https://raw.githubusercontent.com/edisonchandam/Lyrics-Generator-plugin-/main/plugins/multilang_lyrics.js"
     }
   ]
 }
