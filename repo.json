@@ -1,25 +1,29 @@
 {
-  "manifestVersion": 1,
-  "apiVersion": "v1",
+  "schema_version": "1.0",
   "name": "MultiLang Lyrics Repository",
-  "description": "Lyrics fetcher and AI generator for English, Manipuri (Meiteilon), Hindi, and more.",
-  "version": "1.0.0",
-  "author": "Edison Chandam",
+  "description": "Lyrics repository for Bloomee.",
+  "thumbnail_url": null,
+  "generated_at": "2026-12-31T10:57:00Z",
+  "plugin_count": 1,
   "plugins": [
     {
-      "id": "multilang-lyrics-en-mni-hi",
-      "name": "MultiLang Lyrics (EN / MNI / HI)",
-      "description": "Fetches synced lyrics from LRCLIB and falls back to Gemini AI for regional languages.",
-      "version": "1.0.0",
-      "author": "Edison Chandam",
-      "type": "lyrics",
-      "languages": [
-        "en",
-        "mni",
-        "hi",
-        "auto"
-      ],
-      "url": "https://raw.githubusercontent.com/edisonchandam/Lyrics-Generator-plugin-/main/plugins/multilang_lyrics.js"
+      "asset_name": "lrcnet.bex",
+      "created_at": "2026-12-31T10:57:00Z",
+      "description": "Lyrics provider for English, Manipuri, and Hindi.",
+      "id": "lyrics-provider.edisonchandam.multilanglyrics",
+      "last_updated": "2026-12-31T10:57:00Z",
+      "manifest_version": "1.0",
+      "name": "multilang-lyrics",
+      "publisher": {
+        "contact": null,
+        "name": "Edison Chandam",
+        "url": "https://github.com/edisonchandam"
+      },
+      "thumbnail_url": "https://lrclib.net/assets/lrclib-370c57eb.png",
+      "type": "lyrics-provider",
+      "version": "1",
+      "download_url": "https://github.com/edisonchandam/Lyrics-Generator-plugin-/releases/download/v1.0.0/lrcnet.bex",
+      "released_at": "2026-12-31T10:57:00Z"
     }
   ]
 }
